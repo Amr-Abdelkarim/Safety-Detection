@@ -5,7 +5,7 @@ import { TokenContext } from "../context/auth";
 
 const API = "http://aman-backend.runasp.net";
 const riskText = { High: "عالية", Suspicious: "مشبوه", Low: "منخفضة" };
-
+// history 
 export default function History() {
   const { token } = useContext(TokenContext);
   const [analyses, setAnalyses] = useState([]);
